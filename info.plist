@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>contactName</key>
+	<string>Tony Perrie</string>
+	<key>description</key>
+	<string>Support for nix files</string>
+	<key>name</key>
+	<string>Nix</string>
+	<key>uuid</key>
+	<string>671e7a18-04ae-44d7-8b1c-e11d9f3ef973</string>
+</dict>
+</plist>
